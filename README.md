@@ -17,6 +17,10 @@ Archivos:
 Recorrido Inorder:
 1 2 3 4 5 6
 
+## Video de la explicación
+
+[Ver la explicación del ejercicio 1: Tree – Inorder Traversal](https://drive.google.com/file/d/1iQaxyZ5xWHI-_bib8WZVpTLUNWo7NjH-/view?t=2.37)
+
 ---
 
 # Ejercicio 2 - Tree: Top View
@@ -36,6 +40,10 @@ El objetivo de este ejercicio es imprimir la vista superior (Top View) de un ár
 ## Resultado esperado
 Vista superior:
 1 2 5 6
+
+## Video de la explicación
+
+[Ver la explicación del ejercicio 2: Tree – Top View (14 min 44 s)](https://drive.google.com/file/d/14Onbfjwu8uHd_uaBdiz5dc29yAnZCtsK/view?t=0.835)
 
 ---
 
