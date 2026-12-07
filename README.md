@@ -43,7 +43,7 @@ Vista superior:
 
 ## Video de la explicación
 
-[Ver la explicación del ejercicio 2: Tree – Top View (14 min 44 s)](https://drive.google.com/file/d/14Onbfjwu8uHd_uaBdiz5dc29yAnZCtsK/view?t=0.835)
+[Ver la explicación del ejercicio 2: Tree – Top View](https://drive.google.com/file/d/14Onbfjwu8uHd_uaBdiz5dc29yAnZCtsK/view?t=0.835)
 
 ---
 
